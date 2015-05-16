@@ -20,3 +20,13 @@ If you use DO-MPC for published work please cite it as:
 
 S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Fast, Efficient and Sustainable Development of Robust NMPC Solutions. Submitted to _IEEE Transactions on Control Systems Technology_, 2015.
 # Get Started in 60 Minutes
+1. Write the model equations in the file `model_template.py_`
+2. Describe the Optimal Control Problem (OCP) in the file `model_template.py`. The OCP description contains:
+    - Initial Condition
+    - Cost function
+    - Constraints
+3. Describe the controller parameters in the file `template_optimizer.py`
+4. Describe the simulator parameters in the file `template_simulator.py`
+5. Describe the observer in the file `template_observer.py`
+6. Choose the plotting of the results by modifying `template_plotting.py`
+7. Run DO-MPC using `python do-mpc.py`
